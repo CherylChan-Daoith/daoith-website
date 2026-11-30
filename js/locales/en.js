@@ -818,9 +818,9 @@ window.DAOITH_I18N_EN = {
           variant: 'pricing-tiers',
           headers: ['Tier', 'Fits', 'Fee', 'Focus'],
           rows: [
-            ['Basic', 'Trading · sales ≤ ¥50M', '¥80,000', 'Process / data + policies / mid-platform'],
-            ['Advanced', 'Trading ¥50M–¥100M, or manufacturing ≤ ¥50M', '¥120,000', 'Basic + finance digitalization upgrade'],
-            ['Premium', 'Manufacturing · sales ¥50M–¥100M', '¥180,000', 'Advanced + deeper digital management'],
+            ['Basic', 'Trading · sales ≤ ¥500M', '¥80,000', 'Process / data + policies / mid-platform'],
+            ['Advanced', 'Trading ¥500M–¥1B, or manufacturing ≤ ¥500M', '¥120,000', 'Basic + finance digitalization upgrade'],
+            ['Premium', 'Manufacturing · sales ¥500M–¥1B', '¥180,000', 'Advanced + deeper digital management'],
           ],
         },
         pricingNote:
