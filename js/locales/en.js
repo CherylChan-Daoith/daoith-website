@@ -1503,7 +1503,7 @@ window.DAOITH_I18N_EN = {
       title: 'Founder, DAOITH Consulting',
       edu: 'BA Fudan University, CTA, CMA (US)',
       bullets: [
-        '15+ years in cross-border e-commerce and tax. Held roles at Deloitte China, a listed cross-border group, and Alibaba.com. Hands-on experience in customs, tax, and foreign-exchange administration in cross-border trade.',
+        '15+ years in cross-border e-commerce and tax. Former Senior Tax Manager at Deloitte China, Head of Tax at a listed cross-border e-commerce group, and Head of the Tax & Finance Professional Capability Center at Alibaba.com. Hands-on experience in customs, tax, and foreign-exchange administration in cross-border trade.',
       ],
     },
     {
